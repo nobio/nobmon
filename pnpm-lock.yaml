@@ -24,7 +24,7 @@ importers:
         specifier: ^0.0.6
         version: 0.0.6
       mqtt:
-        specifier: ^5.16.0
+        specifier: ^5.16.1
         version: 5.16.1(supports-color@5.5.0)
       node-nmap:
         specifier: ^4.0.0
